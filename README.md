@@ -80,3 +80,6 @@ MySQL Database
         +---- Attendance
         +---- Assessments
         +---- Marks
+
+ Git and Github setup completed.
+        
